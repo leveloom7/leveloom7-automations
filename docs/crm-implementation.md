@@ -28,6 +28,10 @@ We do not make the team drop the Excel it knows. AI is connected to the tools yo
 
 A request from Instagram has waited 3 hours. The assistant asks the owner: "Hand it to the person on duty?" The owner taps "Hand over", and the manager on duty gets it with a 15:00 deadline.
 
+## Price
+
+One process turnkey from 1 486 €, support from 23 € a month. The total depends on how many processes, people and programs need to be connected.
+
 ## Timeline and data
 
 - The first part, for example requests and clients, can go live in 2–3 weeks. A typical project of this size: 3–4 weeks to launch. The date is fixed in the spec.

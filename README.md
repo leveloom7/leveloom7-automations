@@ -33,7 +33,14 @@ Nothing goes out without your approval: the bot and the system suggest, you deci
 
 ## Prices and how to start
 
-Current prices for the workshop, a turnkey implementation of one process and monthly support are published on [leveloom7.com](https://leveloom7.com/en/o-nas). The exact quote comes after a free 30-minute call, priced separately for setting up a ready-made system and for building your own.
+| What | Price |
+|---|---|
+| Workshop "Your own bot in 3 hours", online | 117 € |
+| Workshop, in person in Warsaw | 168 € |
+| One process, done for you (for example, collecting documents for car registration) | from 1 486 € |
+| Support: changes, new documents and questions in the bot | from 23 € a month |
+
+Prices as published on [leveloom7.com/en/o-nas](https://leveloom7.com/en/o-nas). The exact quote comes after a free 30-minute call, priced separately for setting up a ready-made system and for building your own.
 
 - Book a call or message us: [Telegram](https://t.me/serhii_shandaliuk)
 - Try the demo bot of a sworn translation office: [t.me/shandaliuk_demo_bot](https://t.me/shandaliuk_demo_bot?start=lvlup-perevody)
