@@ -43,7 +43,7 @@ Nothing goes out without your approval: the bot and the system suggest, you deci
 Prices as published on [leveloom7.com/en/o-nas](https://leveloom7.com/en/o-nas). The exact quote comes after a free 30-minute call, priced separately for setting up a ready-made system and for building your own.
 
 - Book a call or message us: [Telegram](https://t.me/serhii_shandaliuk)
-- Try the demo bot of a sworn translation office: [t.me/shandaliuk_demo_bot](https://t.me/shandaliuk_demo_bot?start=lvlup-perevody)
+- Try the bot we built for a sworn translation office in Warsaw: [open it in Telegram](https://t.me/shandaliuk_demo_bot?start=lvlup-perevody)
 - Workshop "Your own bot in 3 hours", online or in person in Warsaw, up to 10 people: [leveloom7.com/en/praktikum](https://leveloom7.com/en/praktikum)
 
 ## Projects we can show

@@ -12,14 +12,14 @@ Clients ask the same things every day: how much it costs, when it will be ready,
 4. It answers only from your price list and rules. If there is no price or the case is unusual, it says it will check and passes the question to a person.
 5. You get a summary on Telegram: who wrote, what they sent, the price and what is missing.
 
-## Example: sworn translation office
+## Client project: sworn translation office
 
 - The client sends a photo of a birth certificate and asks the price of a sworn translation.
 - The bot identifies the document, counts the pages and quotes the price and deadline from the office's price list.
 - The translator confirms the price with one tap. Without confirmation the order does not go ahead.
 - The AI runs on a mini PC in the office, so client documents never go to the cloud. This matters because a sworn translator must keep everything learned while translating confidential.
 
-Demo: [t.me/shandaliuk_demo_bot](https://t.me/shandaliuk_demo_bot?start=lvlup-perevody). Article: [leveloom7.com/en/blog/bot-biuro-tlumaczen](https://leveloom7.com/en/blog/bot-biuro-tlumaczen)
+Try the bot from this project: [open it in Telegram](https://t.me/shandaliuk_demo_bot?start=lvlup-perevody). Article: [leveloom7.com/en/blog/bot-biuro-tlumaczen](https://leveloom7.com/en/blog/bot-biuro-tlumaczen)
 
 ## Example: car registration from Germany
 
