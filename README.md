@@ -6,7 +6,7 @@ This repository describes the typical automations we build, written as short spe
 
 ## Who we are
 
-- An international team of 11–14 specialists in different countries, so a big task is split between several people.
+- An international team of 14 specialists in different countries, so a big task is split between several people.
 - Serhii Shandaliuk, developer: bots and automation, 11 years in software.
 - Viktoria Mungalova, organiser: meetings and a community of entrepreneurs in Warsaw.
 - Office in Warsaw, working across Europe. We speak Polish and English.
