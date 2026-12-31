@@ -12,6 +12,7 @@ Copies of articles published on the website, each with a link to the original.
 - [Elementor add-on flaw exposes WordPress site databases](en/news-essential-addons-elementor-plugin-vulnerability-1225.md)
 - [Update work iPhones and iPads: CISA lists an exploited flaw](en/news-iphone-ipad-update-cisa-kev-1224.md)
 - [Critical Livewire flaw: check the web apps your office uses](en/news-livewire-critical-flaw-website-update-1230.md)
+- [PHP 8.2 loses security support: what to ask your web host](en/news-php-8-2-security-support-ends-1231.md)
 
 ## PL
 
